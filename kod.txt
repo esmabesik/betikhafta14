@@ -1,0 +1,28 @@
+car=['ali','veli','x','y']
+(4) ['ali', 'veli', 'x', 'y']
+for (let i=0;i<car.length;i++){console.log(car[i]);alert(i)}
+ ali
+ veli
+ x
+ y
+****
+a=prompt('ismini yaz')
+'esma'
+console.log(a)
+esma
+****
+
+a=prompt('m? y?')
+if(a==='muhammed'){
+for (let i=0;i<a.length;i++){
+ alert(a[i])
+}}
+else if(a==='yusuf'){
+ str=''
+for (let i=0; i<a.length; i++ ){
+  str+=a[i]
+  alert(str);
+}}
+else{
+ alert('yanlış ismi seçtiniz')
+}
